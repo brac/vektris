@@ -1,0 +1,11 @@
+node_modules
+dist
+.vite
+.DS_Store
+*.log
+vektris-session.log
+.env
+.env.local
+
+# Local, machine-specific Claude Code settings
+.claude/settings.local.json
